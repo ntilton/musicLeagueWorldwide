@@ -14,6 +14,7 @@ Monorepo starter for a React frontend and Django API backend.
 ```bash
 cd frontend
 npm install
+cp .env.example .env
 npm run dev
 ```
 Frontend runs on `http://localhost:5173`.
@@ -27,3 +28,9 @@ cd backend
 ../.venv/bin/python manage.py runserver
 ```
 API health endpoint: `http://127.0.0.1:8000/api/health/`
+
+## First feature slice
+- `GET /api/leagues/` lists leagues
+- `POST /api/leagues/` creates a league with `name` and optional `description`
+
+The frontend now includes a leagues list and create form that call the Django API.

@@ -11,6 +11,8 @@ frontend/dist/
 # Environment files
 .env
 .env.*
+!.env.example
+!frontend/.env.example
 
 # OS/editor
 .DS_Store
